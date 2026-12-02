@@ -2,7 +2,8 @@
 """The Midnight Toast Recipe Contest — make.fun entry.
 
 Writes one short toast recipe — one slice of bread and four ordinary
-pantry ingredients — to /output/entry.txt.
+pantry ingredients — to /output/entry.txt. Sweet, salty and a little
+heat, ready in under five minutes with no special equipment.
 """
 
 import os
